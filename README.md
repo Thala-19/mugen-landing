@@ -55,10 +55,10 @@ Open [http://localhost:3000](http://localhost:3000) in your browser to view the 
 
 ### Available Scripts
 
-- `npm run dev` — Run the development server with Turbopack.
-- `npm run build` — Build the application for production with Turbopack.
-- `npm run start` — Start the production server after building.
-- `npm run lint` — Run ESLint to check code quality.
+- `npm run dev` : Run the development server with Turbopack.
+- `npm run build` : Build the application for production with Turbopack.
+- `npm run start` : Start the production server after building.
+- `npm run lint` : Run ESLint to check code quality.
 
 ### Deployment
 
@@ -74,7 +74,7 @@ Contributions are welcome! Feel free to open an issue to discuss changes or subm
 
 ## Authors and acknowledgment
 
-- **Thala-19 (Meyathala Razditya)** — Repository creator and maintainer
+- **Thala-19 (Meyathala Razditya)** : Repository creator and maintainer
 - Built with Next.js, React, TypeScript, Tailwind CSS, Framer Motion, Lucide React, Radix UI, and Supabase.
 - Uses `next/font` to automatically optimize and load Geist, a font family for Vercel.
 
